@@ -51,7 +51,7 @@ document.addEventListener("alpine:init", () => {
         const data = await response.json();
         this.stats = data.stats;
         this.teams = data.teams.slice(0, 2);
-        this.availableTeams = data.teams.slice(1);
+        this.availableTeams = data.teams.slice(1, 8);
         this.activeTeamId = this.teams[1]?.id ?? "";
         this.battleDocument = data.document;
       } catch (error) {
